@@ -1,0 +1,188 @@
+{
+  "info": {
+    "name": "SmartCollabs API Testing",
+    "description": "Collection complète de tests pour la correction des APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. AUTH - Register",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": {"raw": "http://localhost:5000/api/auth/register", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "auth", "register"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"full_name\": \"Test User\",\n  \"email\": \"test@test.com\",\n  \"phone_number\": \"+237690000001\",\n  \"password\": \"Test123\",\n  \"primary_skill\": \"Python\",\n  \"primary_skill_mastery_score\": 8,\n  \"primary_skill_experience_months\": 24,\n  \"weekly_sprint_available_hours\": 35,\n  \"work_commitment_score\": 8\n}"
+        }
+      }
+    },
+    {
+      "name": "2. AUTH - Login",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "url": {"raw": "http://localhost:5000/api/auth/login", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "auth", "login"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"test@test.com\",\n  \"password\": \"Test123\"\n}"
+        }
+      }
+    },
+    {
+      "name": "3. PROJECTS - Create Project",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/projects", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "projects"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"project_name\": \"Test Project\",\n  \"project_start_date\": \"2026-02-22\",\n  \"client_deadline\": \"2026-06-30\"\n}"
+        }
+      }
+    },
+    {
+      "name": "4. PROJECTS - Get All Projects",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/projects", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "projects"]}
+      }
+    },
+    {
+      "name": "5. PROJECTS - Get Project Members (FIX PRINCIPAL)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/projects/1/members", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "projects", "1", "members"]},
+        "description": "CETTE ROUTE ÉTAIT EN ERREUR AVEC 'Accès non autorisé'. Elle devrait maintenant fonctionner."
+      }
+    },
+    {
+      "name": "6. SPRINTS - Get All Sprints (NOUVEAU)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/sprints", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "sprints"]}
+      }
+    },
+    {
+      "name": "7. SPRINTS - Create Sprint",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/sprints", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "sprints"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sprint_name\": \"Sprint 1\",\n  \"sprint_start_date\": \"2026-02-22\",\n  \"sprint_end_date\": \"2026-03-07\",\n  \"project_id\": 1\n}"
+        }
+      }
+    },
+    {
+      "name": "8. SPRINTS - Get Sprint Tasks (NOUVEAU)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/sprints/1/tasks", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "sprints", "1", "tasks"]}
+      }
+    },
+    {
+      "name": "9. TASKS - Get All Tasks (NOUVEAU)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/tasks", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "tasks"]}
+      }
+    },
+    {
+      "name": "10. TASKS - Create Task",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/tasks", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "tasks"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"task_name\": \"Test Task\",\n  \"task_type\": \"Feature\",\n  \"task_complexity\": 5,\n  \"required_experience_level\": 3,\n  \"task_priority\": 3,\n  \"estimated_time_hours\": 8,\n  \"user_id\": 1,\n  \"project_id\": 1,\n  \"sprint_id\": 1,\n  \"start_date\": \"2026-02-22\"\n}"
+        }
+      }
+    },
+    {
+      "name": "11. TASKS - Add Comment (NOUVEAU)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/tasks/1/comments", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "tasks", "1", "comments"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"comment_text\": \"Ceci est un test de commentaire\"\n}"
+        }
+      }
+    },
+    {
+      "name": "12. TASKS - Get Comments (NOUVEAU)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/tasks/1/comments", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "tasks", "1", "comments"]}
+      }
+    },
+    {
+      "name": "13. TASKS - Update Status (NOUVEAU)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/tasks/1/status", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "tasks", "1", "status"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"task_status\": \"In Progress\"\n}"
+        }
+      }
+    },
+    {
+      "name": "14. ML - Predict Risk (RENOMMÉ)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Content-Type", "value": "application/json"},
+          {"key": "Authorization", "value": "Bearer {{access_token}}"}
+        ],
+        "url": {"raw": "http://localhost:5000/api/ml/predict", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "ml", "predict"]},
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"task_complexity\": 6,\n  \"required_experience_level\": 5,\n  \"task_priority\": 5,\n  \"estimated_time_hours\": 16,\n  \"user_experience_on_this_skill\": 12,\n  \"user_skill_mastery\": 8,\n  \"user_workload\": 35\n}"
+        }
+      }
+    },
+    {
+      "name": "15. ML - Get Predictions (NOUVEAU)",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{access_token}}"}],
+        "url": {"raw": "http://localhost:5000/api/ml/predictions/1", "protocol": "http", "host": ["localhost"], "port": ["5000"], "path": ["api", "ml", "predictions", "1"]}
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "access_token",
+      "value": "",
+      "type": "string",
+      "description": "À remplir après login avec le token reçu"
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+task_id,user_id,project_id,sprint_id,task_name,required_experience_level,task_type,task_complexity,estimated_time_hours,actual_time_hours,task_priority,start_date,end_date,task_stage,task_status
+1,5,1,3,Create responsive table component,1,Frontend,2,11.6,20.1,3,2024-07-05,2024-07-08,Done,Late
+2,36,1,2,Design microservice architecture,3,Backend,4,22.1,17.7,3,2024-06-19,,Code Review,InProgress
+3,15,1,3,Setup Docker containerization,5,DevOps,5,14.6,11.7,1,2024-07-01,,In Progress,InProgress
+4,47,1,4,Build real-time WebSocket server,5,Backend,7,31.9,25.8,2,2024-07-17,2024-07-21,Done,Completed
+5,41,1,4,Create bug reproduction steps,5,Testing,4,23.1,22.2,2,2024-07-20,2024-07-22,Done,Completed
+6,13,1,5,Implement role-based access control,4,Backend,4,14.3,12.5,3,2024-08-01,,Code Review,InProgress
+7,1,1,4,Conduct card sorting exercise,3,UXDesign,4,18.4,41.7,4,2024-07-17,2024-07-24,Done,Late
+8,21,1,2,Design wireframe prototypes,5,UXDesign,5,29.2,67.1,2,2024-06-21,2024-06-29,Done,Late
+9,40,1,4,Create background job processor,4,Backend,4,15.8,33.5,3,2024-07-19,2024-07-24,Done,Late
+10,36,1,4,Build real-time WebSocket server,8,Backend,7,28.5,25.1,1,2024-07-18,2024-07-23,Done,Completed
+11,9,1,3,Document database schema,1,Documentation,1,3.9,2.9,2,2024-07-01,,In Progress,InProgress
+12,31,1,6,Configure load balancer setup,4,DevOps,5,24.6,21.0,2,2024-08-16,2024-08-19,Done,Completed
+13,25,1,3,Setup monitoring and alerting,4,DevOps,4,16.0,12.1,1,2024-07-02,2024-07-04,Done,Completed
+14,15,1,3,Create database migration scripts,5,Backend,5,30.7,68.9,3,2024-07-04,2024-07-13,Done,Late
+15,6,1,2,Implement search functionality,7,Backend,6,31.3,60.9,4,2024-06-21,2024-06-29,Done,Late
+16,7,1,3,Execute regression testing,2,QA,3,15.8,26.9,2,2024-07-02,2024-07-07,Done,Late
+17,13,1,4,Build file upload handling,4,Backend,4,22.6,21.9,4,2024-07-20,2024-07-24,Done,Completed
+18,3,1,3,Implement biometric authentication,3,Mobile,3,20.3,18.6,1,2024-07-03,2024-07-06,Done,Completed
+19,49,1,3,Implement search functionality,7,Backend,6,26.1,38.1,3,2024-07-06,2024-07-12,Done,Late
+20,19,1,5,Write automated test suite,3,QA,3,15.4,29.9,4,2024-08-02,2024-08-07,Done,Late
+21,27,1,5,Create release notes,4,Documentation,4,18.4,19.9,3,2024-07-30,2024-08-03,Done,Completed
+22,20,1,3,Design microservice architecture,2,Backend,4,24.8,20.2,3,2024-07-01,2024-07-04,Done,Completed
+23,22,1,5,Perform load testing analysis,2,QA,3,10.1,9.7,2,2024-08-03,2024-08-04,Done,Completed
+24,14,1,2,Design mobile onboarding flow,5,Mobile,4,15.8,13.6,5,2024-06-20,,Code Review,InProgress
+25,31,1,3,Implement secrets management,6,DevOps,5,27.1,22.9,2,2024-07-04,2024-07-07,Done,Completed
+26,14,1,6,Implement native camera integration,4,Mobile,4,17.1,15.7,4,2024-08-17,2024-08-19,Done,Completed
+27,47,1,5,Design microservice architecture,4,Backend,5,31.3,32.4,2,2024-08-01,2024-08-06,Done,Completed
+28,47,1,5,Build test automation framework,5,QA,4,25.1,15.5,2,2024-07-31,,In Progress,InProgress
+29,4,1,3,Implement secrets management,4,DevOps,5,17.9,18.8,4,2024-07-05,2024-07-09,Done,Completed
+30,50,1,6,Execute stress testing scenarios,6,QA,4,15.8,14.0,1,2024-08-14,,Code Review,InProgress
+31,35,1,5,Create infrastructure as code,6,DevOps,5,17.4,9.1,2,2024-07-31,,Code Review,InProgress
+32,3,1,2,Build geolocation tracking,4,Mobile,5,16.9,34.0,3,2024-06-22,2024-06-27,Done,Late
+33,16,1,2,Create responsive table component,4,Frontend,4,20.2,17.7,2,2024-06-19,,Testing,InProgress
+34,23,1,5,Build background task processing,2,Mobile,3,23.0,19.6,4,2024-08-01,2024-08-05,Done,Completed
+35,49,1,2,Build offline data sync,6,Mobile,4,23.0,32.4,4,2024-06-18,2024-06-23,Done,Late
+36,25,1,4,Setup monitoring and alerting,3,DevOps,5,29.6,23.1,3,2024-07-18,2024-07-21,Done,Completed
+37,2,1,5,Implement dark mode toggle,5,Frontend,3,17.4,15.3,3,2024-07-31,,Code Review,InProgress
+38,4,1,3,Design wireframe prototypes,4,UXDesign,3,20.2,10.5,2,2024-07-06,,Testing,InProgress
+39,2,1,5,Design landing page hero section,3,Frontend,5,20.2,29.6,4,2024-08-02,2024-08-05,Done,Late
+40,6,1,4,Perform exploratory testing,4,Testing,2,6.7,8.1,1,2024-07-20,2024-07-21,Done,Late
+41,26,1,3,Design mobile-first navigation,2,Mobile,3,13.5,10.1,2,2024-07-06,,Testing,InProgress
+42,20,1,2,Implement JWT token validation,6,Backend,5,20.7,17.2,5,2024-06-22,2024-06-25,Done,Completed
+43,8,1,6,Build payment gateway integration,2,Backend,4,21.3,20.4,2,2024-08-15,2024-08-17,Done,Completed
+44,20,1,5,Design database schema optimization,7,Backend,5,20.3,27.4,4,2024-08-02,2024-08-07,Done,Late
+45,48,1,1,Conduct user research study,3,UXDesign,4,20.5,17.1,4,2024-06-03,2024-06-06,Done,Completed
+46,16,1,2,Design admin panel interface,7,Frontend,5,19.9,16.5,1,2024-06-19,2024-06-23,Done,Completed
+47,31,1,5,Build test data generators,3,Testing,2,9.2,9.8,1,2024-08-01,2024-08-02,Done,Completed
+48,16,1,3,Implement dark mode toggle,2,Frontend,2,9.1,5.5,3,2024-07-04,,Code Review,InProgress
+49,49,1,3,Create data pipeline architecture,6,DataScience,4,19.3,19.4,2,2024-07-02,2024-07-05,Done,Completed
+50,12,1,3,Design database schema optimization,6,Backend,5,15.6,9.9,4,2024-07-01,,In Progress,InProgress
+51,35,1,4,Create splash screen animation,2,Mobile,4,19.6,12.9,4,2024-07-18,,Code Review,InProgress
+52,50,1,3,Create API integration tests,3,QA,4,21.9,22.6,2,2024-07-05,2024-07-09,Done,Completed
+53,22,1,4,Write automated test suite,7,QA,5,29.0,25.3,4,2024-07-16,2024-07-19,Done,Completed
+54,8,1,4,Design database schema optimization,3,Backend,5,11.4,9.8,3,2024-07-18,2024-07-21,Done,Completed
+55,2,1,2,Optimize image loading performance,5,Frontend,3,9.2,7.6,1,2024-06-20,2024-06-22,Done,Completed
+56,16,1,3,Create dropdown menu component,6,Frontend,5,24.2,34.7,3,2024-07-05,2024-07-09,Done,Late
+57,5,1,5,Implement JWT token validation,2,Backend,4,16.0,8.6,3,2024-08-02,,In Progress,InProgress
+58,47,1,5,Design database indexing strategy,4,Backend,6,35.2,41.5,3,2024-08-03,2024-08-09,Done,Late
+59,41,1,2,Execute acceptance testing,1,Testing,1,3.0,2.6,4,2024-06-21,2024-06-22,Done,Completed
+60,21,1,3,Build date picker component,3,Frontend,5,22.0,8.0,2,2024-07-03,,In Progress,InProgress
+61,24,1,2,Implement dark mode toggle,3,Frontend,5,17.3,14.8,4,2024-06-21,,Testing,InProgress
+62,50,1,4,Create smoke test suite,4,QA,4,14.1,8.5,1,2024-07-17,,Code Review,InProgress
+63,47,1,3,Build offline data sync,5,Mobile,5,29.2,27.6,1,2024-07-01,2024-07-06,Done,Completed
+64,13,1,3,Implement clustering algorithm,5,DataScience,6,23.0,17.9,3,2024-07-01,2024-07-05,Done,Completed
+65,17,1,1,Configure auto-scaling rules,9,DevOps,7,30.7,23.6,2,2024-06-05,2024-06-09,Done,Completed
+66,47,1,3,Implement search functionality,6,Backend,5,23.1,15.0,4,2024-07-05,,In Progress,InProgress
+67,18,1,2,Create data validation middleware,4,Backend,5,21.0,20.7,5,2024-06-20,2024-06-24,Done,Completed
+68,40,1,6,Design admin panel interface,6,Frontend,4,13.8,34.5,3,2024-08-13,2024-08-17,Done,Late
+69,26,1,1,Design wireframe prototypes,4,UXDesign,2,11.5,9.2,4,2024-06-03,2024-06-04,Done,Completed
+70,13,1,5,Implement feature engineering,6,DataScience,5,19.6,28.9,3,2024-08-01,2024-08-05,Done,Late
+71,24,1,6,Create dropdown menu component,7,Frontend,6,28.1,29.0,2,2024-08-16,2024-08-19,Done,Completed
+72,23,1,1,Implement app deep linking,7,Mobile,5,29.0,68.8,4,2024-06-03,2024-06-11,Done,Late
+73,24,1,5,Implement pagination component,3,Frontend,2,16.1,12.5,5,2024-08-01,2024-08-02,Done,Completed
+74,21,1,3,Create notification toast system,4,Frontend,5,19.1,12.8,2,2024-07-06,,Code Review,InProgress
+75,2,1,6,Create reusable button components,2,Frontend,3,14.1,5.3,4,2024-08-12,,Code Review,InProgress
+76,7,1,2,Create unit test coverage,2,QA,4,13.0,11.1,5,2024-06-17,2024-06-18,Done,Completed
+77,46,1,3,Perform security penetration testing,2,QA,4,19.3,17.7,3,2024-07-05,2024-07-09,Done,Completed
+78,20,1,6,Implement user authentication API,5,Backend,5,27.3,44.4,3,2024-08-17,2024-08-23,Done,Late
+79,40,1,5,Create responsive table component,5,Frontend,4,21.9,31.1,4,2024-08-01,2024-08-04,Done,Late
+80,6,1,3,Create data validation middleware,7,Backend,5,24.2,21.0,1,2024-07-03,2024-07-05,Done,Completed
+81,18,1,3,Design database indexing strategy,5,Backend,4,11.9,8.8,2,2024-07-03,,In Progress,InProgress
+82,19,1,1,Perform security penetration testing,5,QA,3,12.2,21.3,2,2024-06-05,2024-06-08,Done,Late
+83,31,1,1,Conduct usability testing session,7,UXDesign,5,34.1,35.1,2,2024-06-03,2024-06-09,Done,Completed
+84,29,1,6,Implement breadcrumb navigation,7,Frontend,6,16.2,16.0,1,2024-08-14,2024-08-17,Done,Completed
+85,40,1,3,Implement dark mode toggle,4,Frontend,2,7.7,6.8,3,2024-07-01,2024-07-03,Done,Completed
+86,13,1,2,Design database indexing strategy,4,Backend,5,27.0,24.5,2,2024-06-20,2024-06-25,Done,Completed
+87,37,1,6,Conduct usability testing session,2,UXDesign,2,11.4,6.9,3,2024-08-14,,Code Review,InProgress
+88,8,1,2,Design database schema optimization,4,Backend,5,28.7,22.4,1,2024-06-19,2024-06-22,Done,Completed
+89,27,1,6,Implement secrets management,5,DevOps,4,22.5,19.6,1,2024-08-17,2024-08-21,Done,Completed
+90,17,1,4,Implement feature engineering,5,DataScience,4,20.5,49.4,4,2024-07-19,2024-07-25,Done,Late
+91,18,1,3,Build test data generators,1,Testing,2,8.9,7.2,3,2024-07-02,2024-07-04,Done,Completed
+92,19,1,2,Create smoke test suite,5,QA,3,7.7,3.3,4,2024-06-22,,Testing,InProgress
+93,26,1,4,Write automated test suite,4,QA,3,17.3,21.6,3,2024-07-17,2024-07-19,Done,Late
+94,24,1,2,Design database indexing strategy,6,Backend,7,29.4,11.1,2,2024-06-19,,Code Review,InProgress
+95,3,1,3,Create splash screen animation,4,Mobile,5,22.2,19.9,2,2024-07-01,2024-07-03,Done,Completed
+96,25,1,6,Configure load balancer setup,5,DevOps,6,26.2,24.3,3,2024-08-14,2024-08-17,Done,Completed
+97,24,1,4,Design settings page UI,5,Frontend,4,19.2,20.3,4,2024-07-17,2024-07-21,Done,Completed
+98,29,1,5,Create data validation middleware,3,Backend,5,19.6,16.6,2,2024-07-29,2024-08-02,Done,Completed
+99,40,1,4,Build data visualization charts,3,Frontend,2,7.0,4.2,5,2024-07-17,,Testing,InProgress
+100,16,1,4,Implement dark mode toggle,6,Frontend,6,32.1,35.2,3,2024-07-19,2024-07-25,Done,Completed
+101,3,1,4,Build QR code scanner,4,Mobile,2,9.5,9.1,3,2024-07-15,2024-07-18,Done,Completed
+102,50,1,4,Build performance benchmarking,4,QA,2,10.3,21.3,4,2024-07-16,2024-07-18,Done,Late
+103,16,1,4,Configure load balancer setup,3,DevOps,5,21.4,21.6,3,2024-07-16,2024-07-18,Done,Completed
+104,29,1,2,Design microservice architecture,5,Backend,4,16.9,17.8,3,2024-06-21,2024-06-25,Done,Completed
+105,5,1,5,Build real-time WebSocket server,5,Backend,6,36.1,26.1,2,2024-07-31,,Testing,InProgress
+106,36,1,3,Create background job processor,5,Backend,5,16.0,5.2,4,2024-07-04,,Code Review,InProgress
+107,34,1,6,Create responsive table component,4,Frontend,4,18.6,6.8,2,2024-08-14,,In Progress,InProgress
+108,18,1,5,Create database migration scripts,7,Backend,5,19.9,15.2,2,2024-07-31,,Testing,InProgress
+109,23,1,1,Build geolocation tracking,7,Mobile,6,30.4,61.5,4,2024-06-08,2024-06-15,Done,Late
+110,44,1,4,Create database migration scripts,3,Backend,4,16.1,6.6,4,2024-07-15,,Code Review,InProgress
+111,32,1,5,Design mobile app mockups,1,UXDesign,2,7.7,6.1,3,2024-07-31,2024-08-02,Done,Completed
+112,13,1,2,Create data visualization dashboard,4,DataScience,5,21.6,15.2,3,2024-06-17,,Testing,InProgress
+113,7,1,2,Build CI/CD test pipeline,4,QA,3,15.6,13.4,1,2024-06-18,,Code Review,InProgress
+114,5,1,1,Design database indexing strategy,4,Backend,4,24.9,19.2,3,2024-06-03,2024-06-05,Done,Completed
+115,17,1,3,Create automated backup system,5,Backend,5,27.6,25.3,3,2024-07-03,2024-07-07,Done,Completed
+116,32,1,6,Implement search functionality,6,Backend,5,24.4,45.5,4,2024-08-13,2024-08-19,Done,Late
+117,3,1,1,Build offline data sync,6,Mobile,4,22.8,32.5,2,2024-06-04,2024-06-10,Done,Late
+118,41,1,4,Execute acceptance testing,1,Testing,3,11.4,10.1,3,2024-07-15,2024-07-16,Done,Completed
+119,2,1,2,Design admin panel interface,5,Frontend,5,27.4,12.9,3,2024-06-17,,In Progress,InProgress
+120,34,1,2,Design admin panel interface,3,Frontend,3,19.3,16.8,3,2024-06-20,2024-06-22,Done,Completed
+121,40,1,3,Implement pagination component,1,Frontend,2,10.8,9.0,5,2024-07-06,2024-07-08,Done,Completed
+122,3,1,2,Perform manual testing cycle,1,Testing,3,16.9,20.2,3,2024-06-17,2024-06-21,Done,Late
+123,40,1,4,Create design system library,1,UXDesign,2,8.4,9.0,2,2024-07-15,2024-07-18,Done,Completed
+124,49,1,4,Create data visualization dashboard,3,DataScience,4,18.0,43.7,2,2024-07-16,2024-07-23,Done,Late
+125,14,1,6,Perform accessibility audit,7,QA,5,20.8,18.6,5,2024-08-17,2024-08-20,Done,Completed
+126,13,1,2,Implement app state management,3,Mobile,4,16.6,13.2,4,2024-06-17,2024-06-18,Done,Completed
+127,50,1,2,Create unit test coverage,3,QA,3,10.0,8.2,4,2024-06-19,2024-06-22,Done,Completed
+128,47,1,4,Implement data caching layer,5,Backend,5,18.5,16.6,5,2024-07-16,,Testing,InProgress
+129,47,1,3,Build audit logging system,4,Backend,5,23.3,38.1,2,2024-07-03,2024-07-08,Done,Late
+130,13,1,3,Design A/B testing framework,7,DataScience,6,32.0,24.2,3,2024-07-03,2024-07-08,Done,Completed
+131,41,1,4,Design database schema optimization,4,Backend,5,22.6,51.1,3,2024-07-18,2024-07-26,Done,Late
+132,14,1,4,Build geolocation tracking,3,Mobile,3,12.6,4.0,4,2024-07-19,,Testing,InProgress
+133,34,1,5,Write integration test cases,1,Testing,3,10.1,8.9,4,2024-08-03,2024-08-06,Done,Completed
+134,7,1,4,Execute stress testing scenarios,5,QA,4,11.7,9.9,3,2024-07-15,2024-07-18,Done,Completed
+135,13,1,4,Implement feature engineering,2,DataScience,4,20.4,34.4,3,2024-07-19,2024-07-24,Done,Late
+136,3,1,6,Implement app state management,1,Mobile,2,10.6,5.6,4,2024-08-17,,Code Review,InProgress
+137,40,1,4,Implement responsive navigation menu,4,Frontend,5,17.3,18.5,4,2024-07-17,2024-07-19,Done,Completed
+138,15,1,6,Create environment provisioning,6,DevOps,6,18.9,43.4,1,2024-08-16,2024-08-21,Done,Late
+139,47,1,6,Build CI/CD test pipeline,1,QA,2,6.8,6.9,3,2024-08-15,2024-08-17,Done,Completed
+140,16,1,1,Create disaster recovery strategy,3,DevOps,5,16.2,5.1,2,2024-06-07,,Code Review,InProgress
+141,9,1,2,Create release notes,1,Documentation,1,6.0,11.9,5,2024-06-22,2024-06-23,Done,Late
+142,40,1,5,Implement dark mode toggle,7,Frontend,6,30.5,47.8,3,2024-07-31,2024-08-06,Done,Late
+143,40,1,5,Create login form with validation,1,Frontend,2,8.2,7.9,3,2024-07-29,2024-07-30,Done,Completed
+144,6,1,1,Build RESTful API endpoints,7,Backend,5,29.2,45.5,5,2024-06-04,2024-06-10,Done,Late
+145,2,1,2,Build search filter interface,3,Frontend,2,8.0,5.4,4,2024-06-18,,Testing,InProgress
+146,15,1,3,Implement responsive navigation menu,3,Frontend,2,10.2,10.7,3,2024-07-03,2024-07-06,Done,Completed
+147,19,1,3,Create API integration tests,3,QA,2,10.9,8.4,5,2024-07-03,,Testing,InProgress
+148,29,1,3,Create data validation middleware,5,Backend,5,15.7,14.3,3,2024-07-05,2024-07-08,Done,Completed
+149,18,1,3,Build RESTful API endpoints,8,Backend,7,35.7,27.7,2,2024-07-03,2024-07-08,Done,Completed
+150,14,1,4,Design pull-to-refresh feature,5,Mobile,3,8.5,12.6,5,2024-07-19,2024-07-22,Done,Late
+151,50,1,3,Perform load testing analysis,6,QA,4,24.7,7.6,4,2024-07-03,,In Progress,InProgress
+152,3,1,2,Build QR code scanner,4,Mobile,2,6.1,4.6,3,2024-06-20,2024-06-20,Done,Completed
+153,21,1,3,Create user manual guide,1,Documentation,1,4.0,8.5,3,2024-07-05,2024-07-07,Done,Late
+154,6,1,3,Implement JWT token validation,3,Backend,5,25.5,10.3,3,2024-07-02,,Testing,InProgress
+155,14,1,2,Create gesture-based interactions,4,Mobile,5,28.5,30.2,3,2024-06-22,2024-06-26,Done,Completed
+156,2,1,3,Create reusable button components,2,Frontend,3,13.6,11.1,4,2024-07-05,2024-07-06,Done,Completed
+157,46,1,4,Create splash screen animation,8,Mobile,6,25.4,18.4,3,2024-07-17,,Testing,InProgress
+158,19,1,3,Create end-to-end test scenarios,4,QA,5,20.8,16.6,2,2024-07-03,2024-07-06,Done,Completed
+159,7,1,2,Perform security penetration testing,7,QA,5,17.2,15.8,2,2024-06-20,2024-06-21,Done,Completed
+160,28,1,6,Implement in-app messaging,6,Mobile,5,25.4,21.0,3,2024-08-15,2024-08-17,Done,Completed
+161,36,1,2,Design database indexing strategy,9,Backend,7,32.8,34.1,4,2024-06-17,2024-06-22,Done,Completed
+162,40,1,5,Create responsive table component,4,Frontend,2,9.3,5.3,3,2024-08-03,,In Progress,InProgress
+163,34,1,3,Design icon set library,1,UXDesign,3,18.5,24.8,2,2024-07-05,2024-07-08,Done,Late
+164,42,1,5,Create time series forecasting,5,DataScience,5,24.8,23.1,3,2024-08-03,2024-08-07,Done,Completed
+165,49,1,2,Implement anomaly detection,3,DataScience,5,34.8,35.4,4,2024-06-18,2024-06-24,Done,Completed
+166,8,1,4,Build performance benchmarking,4,QA,3,11.8,12.5,1,2024-07-15,2024-07-17,Done,Completed
+167,15,1,3,Create login form with validation,4,Frontend,3,15.9,14.7,4,2024-07-05,2024-07-07,Done,Completed
+168,50,1,3,Execute stress testing scenarios,5,QA,5,29.4,11.0,4,2024-07-06,,In Progress,InProgress
+169,20,1,5,Implement user authentication API,5,Backend,4,11.4,18.7,4,2024-08-03,2024-08-05,Done,Late
+170,34,1,3,Create test documentation,1,Testing,2,7.9,5.9,3,2024-07-02,2024-07-03,Done,Completed
+171,18,1,2,Design database indexing strategy,5,Backend,7,25.2,42.0,3,2024-06-20,2024-06-27,Done,Late
+172,31,1,5,Implement lazy loading for images,2,Frontend,2,8.2,15.7,4,2024-07-30,2024-08-02,Done,Late
+173,18,1,4,Implement data caching layer,3,Backend,4,20.5,27.0,3,2024-07-16,2024-07-21,Done,Late
+174,11,1,3,Document database schema,3,Documentation,4,16.8,16.7,3,2024-07-05,2024-07-09,Done,Completed
+175,29,1,2,Create API integration tests,6,QA,5,21.9,44.0,1,2024-06-18,2024-06-23,Done,Late
+176,9,1,4,Document database schema,1,Documentation,1,7.4,8.0,4,2024-07-17,2024-07-18,Done,Completed
+177,16,1,4,Create reusable button components,3,Frontend,5,27.2,46.1,5,2024-07-17,2024-07-24,Done,Late
+178,19,1,4,Build performance benchmarking,2,QA,4,15.5,15.8,3,2024-07-16,2024-07-19,Done,Completed
+179,8,1,4,Implement role-based access control,3,Backend,4,15.7,15.9,1,2024-07-18,2024-07-21,Done,Completed
+180,35,1,2,Configure CI/CD pipeline,4,DevOps,5,21.1,46.5,3,2024-06-22,2024-06-28,Done,Late
+181,40,1,5,Implement responsive navigation menu,4,Frontend,4,20.1,11.5,2,2024-08-03,,Code Review,InProgress
+182,16,1,3,Build geolocation tracking,6,Mobile,6,21.5,13.0,4,2024-07-06,,Testing,InProgress
+183,4,1,1,Create design system library,1,UXDesign,3,14.8,22.0,3,2024-06-03,2024-06-07,Done,Late
+184,32,1,3,Create user persona profiles,4,UXDesign,4,14.3,4.9,4,2024-07-02,,Code Review,InProgress
+185,18,1,3,Implement API rate limiting,4,Backend,4,10.4,8.7,3,2024-07-03,2024-07-05,Done,Completed
+186,11,1,6,Write deployment instructions,3,Documentation,1,7.7,7.6,2,2024-08-15,2024-08-15,Done,Completed
+187,26,1,1,Perform usability testing,1,QA,2,2.1,1.0,5,2024-06-03,,Testing,InProgress
+188,35,1,1,Create automated backup system,5,Backend,4,21.8,19.4,3,2024-06-03,2024-06-07,Done,Completed
+189,22,1,1,Build test automation framework,3,QA,4,14.7,8.4,4,2024-06-06,,Code Review,InProgress
+190,18,1,2,Create test documentation,5,Testing,3,11.3,9.3,2,2024-06-19,2024-06-21,Done,Completed
+191,24,1,2,Optimize image loading performance,5,Frontend,5,29.4,26.1,4,2024-06-19,2024-06-22,Done,Completed
+192,37,1,3,Conduct user research study,2,UXDesign,4,20.7,46.0,4,2024-07-05,2024-07-10,Done,Late
+193,21,1,1,Create design system library,2,UXDesign,3,10.3,8.0,3,2024-06-08,2024-06-09,Done,Completed
+194,8,1,6,Design database schema optimization,4,Backend,6,30.9,26.4,4,2024-08-12,,In Progress,InProgress
+195,17,1,3,Create environment provisioning,3,DevOps,5,20.0,15.2,3,2024-07-02,2024-07-05,Done,Completed
+196,20,1,2,Implement role-based access control,7,Backend,5,19.5,20.1,1,2024-06-20,2024-06-22,Done,Completed
+197,29,1,5,Implement search functionality,6,Backend,5,17.9,13.6,3,2024-07-31,2024-08-02,Done,Completed
+198,3,1,5,Implement app deep linking,8,Mobile,6,34.5,37.3,5,2024-08-03,2024-08-09,Done,Completed
+199,40,1,3,Conduct user research study,2,UXDesign,3,11.5,8.3,3,2024-07-03,,Testing,InProgress
+200,26,1,6,Create mobile payment integration,4,Mobile,3,12.3,22.1,2,2024-08-12,2024-08-15,Done,Late
+201,49,2,11,Design database schema optimization,5,Backend,5,29.3,31.4,5,2024-09-11,2024-09-14,Done,Completed
+202,45,2,11,Document database schema,3,Documentation,2,10.1,8.9,3,2024-09-10,,Testing,InProgress
+203,16,2,10,Design landing page hero section,6,Frontend,4,23.1,49.3,2,2024-08-27,2024-09-04,Done,Late
+204,4,2,11,Design API versioning strategy,4,Backend,6,21.1,16.9,3,2024-09-13,2024-09-17,Done,Completed
+205,9,2,8,Document system architecture,1,Documentation,3,13.2,13.1,4,2024-07-31,2024-08-02,Done,Completed
+206,4,2,10,Setup Docker containerization,6,DevOps,5,22.5,37.3,3,2024-08-29,2024-09-03,Done,Late
+207,22,2,10,Execute cross-browser testing,4,QA,5,22.3,30.8,4,2024-08-26,2024-08-30,Done,Late
+208,16,2,8,Create login form with validation,3,Frontend,3,15.4,13.9,3,2024-07-29,2024-07-30,Done,Completed
+209,50,2,8,Write troubleshooting guide,5,Documentation,3,18.2,35.0,4,2024-07-31,2024-08-05,Done,Late
+210,20,2,8,Implement role-based access control,3,Backend,5,21.1,32.6,4,2024-07-30,2024-08-03,Done,Late
+211,16,2,9,Build file upload component,4,Frontend,3,11.6,10.2,4,2024-08-16,2024-08-18,Done,Completed
+212,23,2,8,Implement app state management,3,Mobile,3,14.4,12.9,2,2024-07-29,2024-08-01,Done,Completed
+213,39,2,9,Conduct competitive analysis,6,UXDesign,5,28.5,9.9,4,2024-08-16,,Code Review,InProgress
+214,33,2,11,Setup monitoring and alerting,4,DevOps,6,30.9,10.1,3,2024-09-10,,In Progress,InProgress
+215,23,2,7,Configure load balancer setup,4,DevOps,5,30.2,31.7,2,2024-07-15,2024-07-20,Done,Completed
+216,2,2,11,Implement breadcrumb navigation,6,Frontend,4,13.9,13.2,3,2024-09-10,2024-09-11,Done,Completed
+217,34,2,11,Create bug reproduction steps,1,Testing,1,6.3,12.4,3,2024-09-09,2024-09-12,Done,Late
+218,36,2,9,Design microservice architecture,5,Backend,6,16.6,17.3,3,2024-08-14,2024-08-18,Done,Completed
+219,20,2,7,Conduct user research study,5,UXDesign,5,32.8,18.5,3,2024-07-17,,In Progress,InProgress
+220,6,2,11,Build real-time WebSocket server,7,Backend,5,28.5,65.5,4,2024-09-10,2024-09-20,Done,Late
+221,30,2,7,Create reusable button components,2,Frontend,4,15.1,14.0,3,2024-07-20,2024-07-23,Done,Completed
+222,47,2,10,Build real-time WebSocket server,7,Backend,5,18.6,15.6,5,2024-08-30,2024-09-02,Done,Completed
+223,29,2,8,Create email notification service,7,Backend,5,27.1,25.2,2,2024-07-30,2024-08-04,Done,Completed
+224,24,2,9,Optimize image loading performance,6,Frontend,4,21.6,18.1,2,2024-08-14,,Code Review,InProgress
+225,46,2,11,Create mobile payment integration,3,Mobile,2,11.7,11.2,3,2024-09-13,2024-09-15,Done,Completed
+226,26,2,10,Create splash screen animation,3,Mobile,3,18.7,7.3,4,2024-08-31,,In Progress,InProgress
+227,49,2,10,Create bug reproduction steps,2,Testing,2,10.1,10.2,4,2024-08-28,2024-08-31,Done,Completed
+228,40,2,11,Conduct usability testing session,1,UXDesign,2,9.3,9.7,3,2024-09-14,2024-09-17,Done,Completed
+229,3,2,8,Design responsive mobile layouts,6,Mobile,4,17.1,17.3,2,2024-07-31,2024-08-03,Done,Completed
+230,5,2,10,Create background job processor,8,Backend,6,25.2,35.6,4,2024-08-31,2024-09-04,Done,Late
+231,6,2,11,Implement API rate limiting,5,Backend,4,13.0,30.1,4,2024-09-10,2024-09-13,Done,Late
+232,46,2,10,Build geolocation tracking,4,Mobile,4,20.0,20.3,1,2024-08-27,2024-08-29,Done,Completed
+233,50,2,10,Build CI/CD test pipeline,5,QA,4,21.5,16.2,3,2024-08-27,,Code Review,InProgress
+234,40,2,9,Implement responsive navigation menu,2,Frontend,3,7.0,15.8,4,2024-08-12,2024-08-14,Done,Late
+235,23,2,11,Build QR code scanner,5,Mobile,3,16.6,13.5,3,2024-09-10,2024-09-12,Done,Completed
+236,31,2,8,Setup monitoring and alerting,4,DevOps,5,25.0,20.6,3,2024-07-31,,Code Review,InProgress
+237,3,2,8,Build offline data sync,5,Mobile,3,17.4,15.4,4,2024-07-29,2024-08-01,Done,Completed
+238,24,2,9,Implement responsive navigation menu,3,Frontend,3,10.4,11.1,2,2024-08-16,2024-08-19,Done,Completed
+239,8,2,10,Implement JWT token validation,6,Backend,5,15.4,8.4,2,2024-08-30,,Testing,InProgress
+240,3,2,8,Create mobile payment integration,7,Mobile,6,23.0,20.0,1,2024-07-29,,In Progress,InProgress
+241,21,2,10,Build data visualization charts,3,Frontend,3,14.2,15.0,3,2024-08-28,2024-08-30,Done,Completed
+242,36,2,10,Implement JWT token validation,3,Backend,5,25.3,26.9,4,2024-08-27,2024-09-01,Done,Completed
+243,2,2,11,Create notification toast system,3,Frontend,4,12.9,12.6,3,2024-09-12,2024-09-13,Done,Completed
+244,43,2,8,Implement automated deployment,5,DevOps,7,29.4,28.3,3,2024-08-03,2024-08-08,Done,Completed
+245,24,2,11,Implement infinite scroll feature,2,Frontend,4,24.6,24.2,3,2024-09-14,2024-09-18,Done,Completed
+246,31,2,9,Create infrastructure as code,7,DevOps,6,32.7,30.9,2,2024-08-17,2024-08-22,Done,Completed
+247,49,2,7,Execute acceptance testing,3,Testing,2,7.0,10.2,1,2024-07-16,2024-07-19,Done,Late
+248,15,2,9,Design wireframe prototypes,3,UXDesign,2,8.7,8.8,3,2024-08-15,2024-08-16,Done,Completed
+249,26,2,9,Design landing page hero section,1,Frontend,2,10.4,9.5,4,2024-08-17,2024-08-19,Done,Completed
+250,39,2,10,Design icon set library,3,UXDesign,3,15.1,32.8,3,2024-08-31,2024-09-04,Done,Late
+251,13,2,7,Implement API rate limiting,8,Backend,6,23.5,46.4,4,2024-07-16,2024-07-21,Done,Late
+252,40,2,8,Create design system library,6,UXDesign,5,25.1,22.8,2,2024-08-01,2024-08-05,Done,Completed
+253,7,2,11,Implement infinite scroll feature,1,Frontend,3,15.5,12.6,1,2024-09-13,2024-09-14,Done,Completed
+254,50,2,9,Create smoke test suite,7,QA,5,28.6,25.1,3,2024-08-17,,Code Review,InProgress
+255,26,2,11,Implement biometric authentication,1,Mobile,2,9.4,7.0,4,2024-09-11,,Testing,InProgress
+256,4,2,9,Implement data caching layer,7,Backend,5,26.7,16.7,4,2024-08-13,,Testing,InProgress
+257,35,2,10,Create disaster recovery strategy,6,DevOps,4,16.9,15.2,3,2024-08-29,2024-08-30,Done,Completed
+258,20,2,8,Create database migration scripts,2,Backend,4,17.4,17.3,4,2024-07-31,2024-08-03,Done,Completed
+259,2,2,10,Create responsive table component,1,Frontend,3,15.8,9.6,4,2024-08-27,,In Progress,InProgress
+260,9,2,10,Setup Docker containerization,7,DevOps,6,25.3,18.9,5,2024-08-28,,In Progress,InProgress
+261,4,2,8,Design icon set library,2,UXDesign,3,17.7,19.2,4,2024-08-02,2024-08-05,Done,Completed
+262,25,2,8,Implement automated deployment,5,DevOps,6,34.5,79.1,2,2024-07-31,2024-08-09,Done,Late
+263,4,2,8,Setup monitoring and alerting,3,DevOps,5,16.8,32.3,3,2024-08-03,2024-08-08,Done,Late
+264,25,2,7,Create backup and recovery plan,4,DevOps,5,23.8,25.2,4,2024-07-19,2024-07-24,Done,Completed
+265,8,2,8,Build audit logging system,9,Backend,7,30.8,32.9,3,2024-08-03,2024-08-09,Done,Completed
+266,24,2,8,Create notification toast system,4,Frontend,3,18.2,14.4,5,2024-08-02,,Testing,InProgress
+267,42,2,9,Design ETL process workflow,8,DataScience,7,21.2,51.7,4,2024-08-16,2024-08-24,Done,Late
+268,50,2,9,Create API integration tests,4,QA,5,27.9,22.0,3,2024-08-16,,Testing,InProgress
+269,4,2,7,Configure CI/CD pipeline,7,DevOps,6,30.7,24.3,1,2024-07-16,,Testing,InProgress
+270,8,2,11,Design database indexing strategy,6,Backend,5,21.4,20.4,1,2024-09-13,2024-09-17,Done,Completed
+271,1,2,9,Build background task processing,3,Mobile,3,13.3,12.5,2,2024-08-15,2024-08-16,Done,Completed
+272,13,2,9,Build sentiment analysis model,4,DataScience,4,24.7,23.3,2,2024-08-17,2024-08-19,Done,Completed
+273,22,2,7,Create end-to-end test scenarios,5,QA,5,15.9,23.0,4,2024-07-16,2024-07-19,Done,Late
+274,6,2,8,Create dropdown menu component,1,Frontend,3,15.3,19.0,5,2024-08-01,2024-08-03,Done,Late
+275,26,2,8,Create smoke test suite,4,QA,4,16.2,14.7,4,2024-08-02,2024-08-05,Done,Completed
+276,47,2,8,Execute compatibility testing,2,QA,2,11.1,8.9,2,2024-07-30,,Code Review,InProgress
+277,17,2,8,Create environment provisioning,7,DevOps,6,23.5,24.7,4,2024-07-29,2024-08-01,Done,Completed
+278,31,2,8,Implement Kubernetes orchestration,2,DevOps,4,19.5,18.4,4,2024-08-02,2024-08-06,Done,Completed
+279,49,2,9,Create data visualization dashboard,7,DataScience,6,21.9,40.0,4,2024-08-14,2024-08-21,Done,Late
+280,30,2,8,Document system architecture,5,Documentation,3,10.1,9.3,2,2024-08-02,2024-08-04,Done,Completed
+281,3,2,8,Create push notification handler,4,Mobile,4,17.9,13.7,1,2024-07-31,2024-08-03,Done,Completed
+282,27,2,8,Create developer onboarding guide,4,Documentation,4,16.8,14.8,3,2024-08-01,2024-08-02,Done,Completed
+283,37,2,9,Conduct usability testing session,5,UXDesign,4,21.7,43.8,4,2024-08-13,2024-08-18,Done,Late
+284,24,2,8,Implement breadcrumb navigation,1,Frontend,2,8.2,7.8,3,2024-07-29,2024-07-31,Done,Completed
+285,16,2,7,Create dropdown menu component,4,Frontend,2,5.8,4.7,3,2024-07-19,2024-07-20,Done,Completed
+286,7,2,11,Perform usability testing,3,QA,5,18.1,18.6,3,2024-09-12,2024-09-14,Done,Completed
+287,6,2,10,Design microservice architecture,5,Backend,4,20.4,21.8,1,2024-08-27,2024-08-31,Done,Completed
+288,28,2,10,Perform security penetration testing,5,QA,4,23.0,46.9,3,2024-08-30,2024-09-06,Done,Late
+289,16,2,9,Design admin panel interface,7,Frontend,5,23.6,20.8,4,2024-08-15,2024-08-19,Done,Completed
+290,44,2,11,Create user persona profiles,3,UXDesign,5,19.9,23.0,2,2024-09-09,2024-09-13,Done,Late
+291,26,2,10,Execute regression testing,6,QA,4,12.7,25.8,4,2024-08-28,2024-09-01,Done,Late
+292,39,2,8,Implement app deep linking,5,Mobile,3,9.6,18.3,4,2024-08-01,2024-08-04,Done,Late
+293,13,2,8,Build payment gateway integration,5,Backend,4,20.4,37.5,4,2024-08-03,2024-08-08,Done,Late
+294,49,2,10,Perform load testing analysis,1,QA,2,6.6,9.9,3,2024-08-27,2024-08-29,Done,Late
+295,40,2,7,Build file upload component,3,Frontend,2,8.5,7.7,3,2024-07-19,2024-07-19,Done,Completed
+296,23,2,11,Create mobile payment integration,2,Mobile,4,21.0,20.6,3,2024-09-13,2024-09-15,Done,Completed
+297,13,2,11,Create data visualization dashboard,8,DataScience,7,28.7,28.8,2,2024-09-14,2024-09-19,Done,Completed
+298,35,2,8,Create developer onboarding guide,1,Documentation,1,4.9,3.9,2,2024-08-02,2024-08-02,Done,Completed
+299,41,2,8,Build test data generators,3,Testing,1,8.8,9.6,3,2024-08-01,2024-08-03,Done,Completed
+300,22,2,9,Write automated test suite,4,QA,3,11.3,10.1,1,2024-08-13,2024-08-15,Done,Completed
+301,17,2,9,Setup SSL certificate management,6,DevOps,7,26.1,22.8,3,2024-08-14,2024-08-18,Done,Completed
+302,25,2,8,Configure load balancer setup,5,DevOps,4,17.6,18.4,2,2024-07-31,2024-08-03,Done,Completed
+303,16,2,10,Create login form with validation,6,Frontend,5,23.7,11.6,4,2024-08-26,,Testing,InProgress
+304,18,2,11,Build test data generators,2,Testing,1,2.5,5.6,4,2024-09-12,2024-09-13,Done,Late
+305,24,2,11,Implement lazy loading for images,3,Frontend,2,10.5,12.2,4,2024-09-09,2024-09-12,Done,Late
+306,19,2,8,Create smoke test suite,3,QA,3,15.8,14.6,2,2024-07-30,2024-07-31,Done,Completed
+307,9,2,10,Create data validation middleware,4,Backend,4,16.4,16.9,3,2024-08-31,2024-09-04,Done,Completed
+308,16,2,11,Implement dark mode toggle,4,Frontend,3,14.1,12.1,2,2024-09-14,2024-09-17,Done,Completed
+309,4,2,7,Optimize image loading performance,2,Frontend,4,12.5,20.5,2,2024-07-15,2024-07-19,Done,Late
+310,22,2,11,Implement user authentication API,5,Backend,4,16.2,13.8,4,2024-09-10,2024-09-12,Done,Completed
+311,49,2,9,Design ETL process workflow,3,DataScience,5,22.7,15.4,2,2024-08-13,,Code Review,InProgress
+312,31,2,9,Design wireframe prototypes,2,UXDesign,4,12.0,10.0,2,2024-08-14,,Code Review,InProgress
+313,41,2,10,Execute acceptance testing,2,Testing,1,5.5,4.9,4,2024-08-27,2024-08-27,Done,Completed
+314,19,2,11,Build offline data sync,1,Mobile,3,13.2,31.8,3,2024-09-09,2024-09-13,Done,Late
+315,22,2,8,Implement API rate limiting,5,Backend,4,19.7,17.0,2,2024-07-29,2024-08-01,Done,Completed
+316,26,2,11,Design responsive mobile layouts,5,Mobile,3,15.3,14.9,5,2024-09-10,2024-09-13,Done,Completed
+317,19,2,9,Perform usability testing,4,QA,4,17.5,20.4,2,2024-08-14,2024-08-18,Done,Late
+318,16,2,10,Conduct usability testing session,3,UXDesign,3,15.7,15.1,1,2024-08-29,2024-08-30,Done,Completed
+319,8,2,9,Implement search functionality,6,Backend,5,16.1,5.6,2,2024-08-15,,Code Review,InProgress
+320,26,2,10,Design responsive mobile layouts,3,Mobile,3,15.8,7.5,3,2024-08-27,,In Progress,InProgress
+321,47,2,10,Build performance benchmarking,5,QA,3,15.6,12.4,3,2024-08-30,2024-09-01,Done,Completed
+322,49,2,7,Implement responsive navigation menu,6,Frontend,5,20.5,15.9,3,2024-07-18,,Testing,InProgress
+323,31,2,8,Conduct user research study,3,UXDesign,5,19.6,20.4,3,2024-07-30,2024-08-01,Done,Completed
+324,49,2,8,Design ETL process workflow,4,DataScience,5,26.6,26.3,1,2024-07-29,2024-08-02,Done,Completed
+325,25,2,8,Create infrastructure as code,6,DevOps,6,27.2,12.0,2,2024-07-29,,In Progress,InProgress
+326,2,2,9,Build search filter interface,4,Frontend,2,5.6,4.5,4,2024-08-12,2024-08-12,Done,Completed
+327,40,2,8,Implement breadcrumb navigation,3,Frontend,3,15.1,15.5,5,2024-07-29,2024-07-30,Done,Completed
+328,39,2,8,Document database schema,3,Documentation,2,7.1,6.4,1,2024-08-03,2024-08-04,Done,Completed
+329,24,2,10,Optimize image loading performance,8,Frontend,6,23.6,14.6,4,2024-08-30,,In Progress,InProgress
+330,48,2,9,Conduct competitive analysis,6,UXDesign,6,28.4,24.9,4,2024-08-17,2024-08-22,Done,Completed
+331,8,2,8,Design landing page hero section,6,Frontend,5,21.3,33.8,4,2024-07-30,2024-08-03,Done,Late
+332,24,2,9,Implement dark mode toggle,2,Frontend,3,18.0,16.8,2,2024-08-12,2024-08-16,Done,Completed
+333,18,2,8,Build audit logging system,4,Backend,6,23.0,23.2,5,2024-07-29,2024-08-01,Done,Completed
+334,25,2,10,Implement breadcrumb navigation,5,Frontend,5,23.5,17.3,4,2024-08-26,,In Progress,InProgress
+335,40,2,9,Build date picker component,2,Frontend,3,15.9,15.1,5,2024-08-16,2024-08-19,Done,Completed
+336,20,2,10,Implement JWT token validation,5,Backend,6,32.8,35.0,3,2024-08-31,2024-09-06,Done,Completed
+337,18,2,10,Implement role-based access control,4,Backend,4,20.6,18.1,3,2024-08-30,,Code Review,InProgress
+338,44,2,9,Create database migration scripts,5,Backend,5,21.4,33.7,3,2024-08-14,2024-08-20,Done,Late
+339,49,2,10,Create test documentation,1,Testing,3,10.2,4.6,3,2024-08-28,,In Progress,InProgress
+340,47,2,8,Create API integration tests,1,QA,2,11.1,7.6,4,2024-08-03,,Testing,InProgress
+341,49,2,7,Implement anomaly detection,3,DataScience,5,24.4,20.2,5,2024-07-18,2024-07-22,Done,Completed
+342,50,2,11,Build CI/CD test pipeline,2,QA,4,14.3,14.1,1,2024-09-10,2024-09-12,Done,Completed
+343,47,2,10,Create end-to-end test scenarios,5,QA,6,24.0,20.2,4,2024-08-28,2024-08-31,Done,Completed
+344,4,2,9,Setup monitoring and alerting,6,DevOps,5,25.7,38.8,3,2024-08-13,2024-08-18,Done,Late
+345,18,2,8,Perform manual testing cycle,2,Testing,4,21.6,17.5,3,2024-07-31,2024-08-03,Done,Completed
+346,13,2,10,Create time series forecasting,5,DataScience,6,25.9,31.7,5,2024-08-31,2024-09-05,Done,Late
+347,4,2,11,Design mobile app mockups,4,UXDesign,6,20.5,16.9,4,2024-09-12,2024-09-16,Done,Completed
+348,26,2,10,Implement biometric authentication,2,Mobile,4,15.3,32.0,5,2024-08-28,2024-09-02,Done,Late
+349,35,2,7,Write automated test suite,1,QA,2,9.4,21.8,2,2024-07-20,2024-07-24,Done,Late
+350,30,2,9,Create user manual guide,4,Documentation,4,18.5,18.5,3,2024-08-13,2024-08-15,Done,Completed
+351,20,2,11,Build real-time WebSocket server,6,Backend,5,23.0,25.1,1,2024-09-11,2024-09-15,Done,Completed
+352,48,2,10,Create user flow diagrams,6,UXDesign,4,24.2,22.6,2,2024-08-29,2024-09-02,Done,Completed
+353,4,2,11,Implement secrets management,3,DevOps,4,20.4,27.3,3,2024-09-13,2024-09-18,Done,Late
+354,13,2,10,Design database schema optimization,4,Backend,4,23.5,20.2,4,2024-08-29,,Testing,InProgress
+355,8,2,11,Implement search functionality,8,Backend,6,35.8,31.4,2,2024-09-10,,Code Review,InProgress
+356,35,2,8,Setup SSL certificate management,5,DevOps,6,30.2,25.1,2,2024-08-02,2024-08-05,Done,Completed
+357,13,2,7,Implement feature engineering,6,DataScience,4,22.5,8.6,3,2024-07-16,,Code Review,InProgress
+358,16,2,8,Implement responsive navigation menu,2,Frontend,2,9.2,7.9,2,2024-07-30,,In Progress,InProgress
+359,40,2,11,Design icon set library,5,UXDesign,5,29.4,26.1,4,2024-09-09,2024-09-14,Done,Completed
+360,3,2,9,Build offline data sync,6,Mobile,4,12.5,9.5,3,2024-08-13,2024-08-15,Done,Completed
+361,31,2,10,Write deployment instructions,2,Documentation,2,12.0,12.9,4,2024-08-28,2024-08-31,Done,Completed
+362,21,2,11,Create gesture-based interactions,2,Mobile,4,19.9,18.1,2,2024-09-14,2024-09-16,Done,Completed
+363,35,2,9,Configure load balancer setup,6,DevOps,5,17.6,6.5,3,2024-08-17,,In Progress,InProgress
+364,12,2,9,Create automated backup system,8,Backend,7,37.0,51.1,5,2024-08-13,2024-08-20,Done,Late
+365,47,2,9,Build test automation framework,3,QA,4,23.2,18.9,2,2024-08-15,2024-08-17,Done,Completed
+366,45,2,7,Build predictive ML model,6,DataScience,5,21.5,14.0,3,2024-07-19,,In Progress,InProgress
+367,29,2,9,Build RESTful API endpoints,9,Backend,7,27.6,37.3,2,2024-08-16,2024-08-22,Done,Late
+368,14,2,8,Design user dashboard layout,5,Frontend,3,16.8,25.8,2,2024-07-29,2024-08-03,Done,Late
+369,22,2,10,Perform security penetration testing,6,QA,5,26.1,26.5,3,2024-08-28,2024-09-02,Done,Completed
+370,16,2,8,Build search filter interface,4,Frontend,4,18.7,18.5,3,2024-08-02,2024-08-06,Done,Completed
+371,13,2,9,Design mobile app mockups,7,UXDesign,5,22.1,18.0,3,2024-08-16,2024-08-20,Done,Completed
+372,27,2,10,Write API documentation,1,Documentation,3,9.4,3.1,3,2024-08-27,,Code Review,InProgress
+373,42,2,8,Design data warehouse schema,3,DataScience,5,27.8,22.0,4,2024-07-29,2024-08-01,Done,Completed
+374,26,2,9,Implement native camera integration,3,Mobile,4,16.4,6.3,4,2024-08-15,,Testing,InProgress
+375,32,2,8,Design mobile onboarding flow,2,Mobile,2,6.5,4.8,4,2024-07-29,,Testing,InProgress
+376,21,2,8,Create mobile payment integration,6,Mobile,4,18.4,21.9,4,2024-07-31,2024-08-03,Done,Late
+377,32,2,10,Create user persona profiles,5,UXDesign,3,10.7,3.4,3,2024-08-28,,Testing,InProgress
+378,3,2,9,Implement app state management,3,Mobile,3,14.6,14.9,5,2024-08-14,2024-08-15,Done,Completed
+379,42,2,9,Build sentiment analysis model,6,DataScience,7,24.7,57.5,5,2024-08-16,2024-08-25,Done,Late
+380,24,2,10,Design user dashboard layout,4,Frontend,3,13.6,7.9,4,2024-08-28,,Code Review,InProgress
+381,46,3,12,Build background task processing,3,Mobile,5,25.4,21.9,3,2024-08-14,2024-08-17,Done,Completed
+382,2,3,12,Build search filter interface,2,Frontend,4,10.7,25.9,3,2024-08-13,2024-08-17,Done,Late
+383,24,3,14,Design settings page UI,7,Frontend,5,30.2,36.9,3,2024-09-01,2024-09-06,Done,Late
+384,16,3,13,Configure auto-scaling rules,8,DevOps,6,23.1,14.8,3,2024-08-27,,Code Review,InProgress
+385,42,3,12,Design A/B testing framework,5,DataScience,4,9.9,23.4,3,2024-08-15,2024-08-18,Done,Late
+386,12,3,15,Design microservice architecture,6,Backend,6,25.0,40.5,1,2024-09-13,2024-09-20,Done,Late
+387,24,3,12,Build data visualization charts,4,Frontend,4,16.1,13.4,1,2024-08-15,2024-08-16,Done,Completed
+388,31,3,13,Design API versioning strategy,6,Backend,5,28.2,21.9,3,2024-08-26,2024-08-29,Done,Completed
+389,16,3,15,Implement breadcrumb navigation,7,Frontend,6,23.5,8.6,1,2024-09-13,,Testing,InProgress
+390,49,3,15,Implement anomaly detection,6,DataScience,6,29.4,20.5,4,2024-09-12,,In Progress,InProgress
+391,43,3,13,Build audit logging system,8,Backend,6,26.0,28.0,2,2024-08-24,2024-08-29,Done,Completed
+392,38,3,15,Build CI/CD test pipeline,4,QA,5,27.3,41.8,1,2024-09-11,2024-09-16,Done,Late
+393,4,3,13,Setup log aggregation system,4,DevOps,4,22.2,42.2,3,2024-08-23,2024-08-29,Done,Late
+394,2,3,15,Implement dark mode toggle,3,Frontend,4,12.3,24.8,3,2024-09-14,2024-09-18,Done,Late
+395,41,3,15,Create bug reproduction steps,3,Testing,1,2.6,5.1,3,2024-09-14,2024-09-16,Done,Late
+396,16,3,14,Setup SSL certificate management,6,DevOps,5,29.8,53.6,3,2024-09-01,2024-09-09,Done,Late
+397,17,3,12,Setup SSL certificate management,5,DevOps,4,18.6,17.5,3,2024-08-13,2024-08-17,Done,Completed
+398,49,3,14,Write integration test cases,2,Testing,1,4.7,3.6,5,2024-09-03,2024-09-05,Done,Completed
+399,42,3,13,Build recommendation engine,3,DataScience,5,24.0,14.2,3,2024-08-27,,Code Review,InProgress
+400,16,3,12,Build search filter interface,6,Frontend,6,19.2,14.3,2,2024-08-12,,Testing,InProgress
+401,13,3,14,Create email notification service,5,Backend,5,26.1,23.0,2,2024-09-05,,In Progress,InProgress
+402,21,3,14,Design icon set library,5,UXDesign,4,23.6,35.6,2,2024-09-06,2024-09-10,Done,Late
+403,45,3,12,Implement in-app messaging,2,Mobile,2,11.8,9.4,5,2024-08-13,2024-08-15,Done,Completed
+404,13,3,13,Implement anomaly detection,7,DataScience,7,39.6,38.7,4,2024-08-26,2024-08-30,Done,Completed
+405,13,3,13,Build recommendation engine,6,DataScience,4,19.0,18.8,4,2024-08-27,2024-08-29,Done,Completed
+406,28,3,14,Implement Kubernetes orchestration,2,DevOps,4,13.7,10.4,3,2024-09-03,2024-09-06,Done,Completed
+407,50,3,12,Create API integration tests,8,QA,6,31.6,31.4,4,2024-08-16,2024-08-20,Done,Completed
+408,34,3,14,Execute acceptance testing,2,Testing,2,12.5,15.4,4,2024-09-03,2024-09-05,Done,Late
+409,36,3,13,Build search filter interface,1,Frontend,2,6.4,12.0,3,2024-08-26,2024-08-28,Done,Late
+410,19,3,13,Create unit test coverage,4,QA,4,12.2,4.7,1,2024-08-24,,Code Review,InProgress
+411,49,3,14,Create bug reproduction steps,4,Testing,4,12.2,10.9,3,2024-09-01,2024-09-04,Done,Completed
+412,16,3,14,Implement infinite scroll feature,1,Frontend,2,10.0,10.9,5,2024-09-06,2024-09-07,Done,Completed
+413,9,3,14,Create user manual guide,3,Documentation,2,9.5,8.1,2,2024-09-05,2024-09-07,Done,Completed
+414,5,3,14,Build RESTful API endpoints,6,Backend,5,27.2,14.5,2,2024-09-06,,Code Review,InProgress
+415,12,3,14,Execute stress testing scenarios,7,QA,5,28.7,60.9,4,2024-09-01,2024-09-09,Done,Late
+416,50,3,12,Implement clustering algorithm,7,DataScience,5,24.8,8.0,4,2024-08-13,,In Progress,InProgress
+417,26,3,13,Execute stress testing scenarios,5,QA,3,6.2,4.9,4,2024-08-23,2024-08-25,Done,Completed
+418,24,3,15,Build data visualization charts,1,Frontend,3,13.6,14.8,4,2024-09-12,2024-09-15,Done,Completed
+419,40,3,13,Create design system library,2,UXDesign,4,18.0,9.4,3,2024-08-23,,Testing,InProgress
+420,6,3,13,Design API versioning strategy,5,Backend,7,23.7,8.3,4,2024-08-25,,Code Review,InProgress
+421,18,3,12,Build test data generators,3,Testing,2,10.7,9.6,4,2024-08-13,2024-08-14,Done,Completed
+422,49,3,14,Execute stress testing scenarios,4,QA,2,13.1,32.5,3,2024-09-03,2024-09-07,Done,Late
+423,39,3,14,Conduct competitive analysis,4,UXDesign,2,7.4,7.3,4,2024-09-03,2024-09-04,Done,Completed
+424,17,3,13,Setup Docker containerization,3,DevOps,5,22.0,47.3,2,2024-08-24,2024-08-31,Done,Late
+425,13,3,13,Design ETL process workflow,6,DataScience,4,12.0,24.8,4,2024-08-26,2024-08-30,Done,Late
+426,16,3,13,Implement pagination component,1,Frontend,2,7.4,12.9,3,2024-08-23,2024-08-24,Done,Late
+427,14,3,15,Build local database storage,4,Mobile,4,12.7,24.4,4,2024-09-13,2024-09-17,Done,Late
+428,32,3,13,Design icon set library,3,UXDesign,2,5.5,5.2,3,2024-08-26,2024-08-26,Done,Completed
+429,3,3,13,Create mobile payment integration,5,Mobile,3,9.6,4.8,3,2024-08-25,,In Progress,InProgress
+430,41,3,14,Create test documentation,4,Testing,2,8.7,5.4,3,2024-09-04,,Code Review,InProgress
+431,24,3,14,Create data pipeline architecture,6,DataScience,5,21.6,11.1,1,2024-09-06,,In Progress,InProgress
+432,30,3,13,Write API documentation,2,Documentation,1,4.1,2.4,2,2024-08-26,,Code Review,InProgress
+433,17,3,13,Implement automated deployment,4,DevOps,4,21.6,18.4,4,2024-08-27,2024-08-29,Done,Completed
+434,29,3,15,Create mobile payment integration,2,Mobile,4,21.5,7.9,3,2024-09-15,,In Progress,InProgress
+435,47,3,13,Execute compatibility testing,6,QA,6,18.7,8.3,3,2024-08-27,,Code Review,InProgress
+436,46,3,12,Create mobile payment integration,1,Mobile,2,7.5,6.8,4,2024-08-15,2024-08-17,Done,Completed
+437,3,3,15,Design mobile onboarding flow,5,Mobile,3,19.8,16.5,3,2024-09-16,,In Progress,InProgress
+438,24,3,13,Optimize image loading performance,3,Frontend,3,20.2,28.8,1,2024-08-22,2024-08-27,Done,Late
+439,18,3,12,Implement search functionality,4,Backend,5,22.2,49.6,3,2024-08-12,2024-08-20,Done,Late
+440,13,3,14,Design microservice architecture,4,Backend,4,16.4,17.5,4,2024-09-05,2024-09-08,Done,Completed
+441,12,3,14,Build payment gateway integration,6,Backend,6,29.4,18.3,1,2024-09-04,,Testing,InProgress
+442,16,3,13,Implement dark mode toggle,2,Frontend,3,13.2,25.2,1,2024-08-23,2024-08-26,Done,Late
+443,45,3,14,Document system architecture,2,Documentation,2,11.9,9.1,5,2024-09-01,,Code Review,InProgress
+444,18,3,15,Create test documentation,1,Testing,3,18.5,16.3,3,2024-09-16,,Code Review,InProgress
+445,50,3,14,Document system architecture,5,Documentation,3,17.2,12.2,5,2024-09-01,,In Progress,InProgress
+446,40,3,12,Implement breadcrumb navigation,4,Frontend,5,21.5,21.9,1,2024-08-17,2024-08-19,Done,Completed
+447,39,3,12,Design accessibility guidelines,2,UXDesign,4,21.5,18.8,3,2024-08-16,2024-08-18,Done,Completed
+448,29,3,15,Build payment gateway integration,4,Backend,6,21.6,19.3,3,2024-09-15,2024-09-18,Done,Completed
+449,35,3,13,Implement secrets management,5,DevOps,4,13.6,33.3,3,2024-08-23,2024-08-28,Done,Late
+450,5,3,12,Create background job processor,8,Backend,7,22.4,40.6,3,2024-08-13,2024-08-19,Done,Late
+451,47,3,15,Implement search functionality,6,Backend,5,19.4,13.4,4,2024-09-13,,In Progress,InProgress
+452,20,3,15,Build real-time WebSocket server,4,Backend,5,15.3,14.5,4,2024-09-11,2024-09-13,Done,Completed
+453,3,3,14,Create user manual guide,3,Documentation,3,12.4,13.1,3,2024-09-02,2024-09-03,Done,Completed
+454,12,3,13,Implement role-based access control,6,Backend,6,18.4,17.7,2,2024-08-22,2024-08-24,Done,Completed
+455,18,3,13,Implement API rate limiting,4,Backend,4,21.7,40.1,4,2024-08-26,2024-09-01,Done,Late
+456,12,3,14,Create email notification service,2,Backend,4,12.9,13.8,3,2024-09-05,2024-09-06,Done,Completed
+457,23,3,15,Build background task processing,5,Mobile,5,16.8,12.2,3,2024-09-15,,In Progress,InProgress
+458,40,3,12,Create design system library,4,UXDesign,5,26.7,27.2,2,2024-08-13,2024-08-16,Done,Completed
+459,26,3,12,Design pull-to-refresh feature,2,Mobile,4,18.4,14.1,1,2024-08-16,2024-08-18,Done,Completed
+460,24,3,12,Build data visualization charts,6,Frontend,4,12.5,13.5,5,2024-08-14,2024-08-17,Done,Completed
+461,32,3,13,Conduct card sorting exercise,5,UXDesign,3,11.5,4.8,3,2024-08-26,,Testing,InProgress
+462,13,3,13,Write integration test cases,1,Testing,3,18.8,45.9,5,2024-08-25,2024-08-30,Done,Late
+463,48,3,15,Write troubleshooting guide,1,Documentation,1,3.8,3.5,3,2024-09-13,2024-09-14,Done,Completed
+464,16,3,13,Implement Kubernetes orchestration,6,DevOps,6,27.0,45.9,3,2024-08-27,2024-09-02,Done,Late
+465,40,3,13,Implement infinite scroll feature,3,Frontend,3,9.8,16.5,5,2024-08-22,2024-08-26,Done,Late
+466,16,3,14,Optimize image loading performance,1,Frontend,2,5.2,4.4,2,2024-09-04,2024-09-06,Done,Completed
+467,11,3,14,Implement clustering algorithm,5,DataScience,4,15.7,12.4,4,2024-09-04,2024-09-06,Done,Completed
+468,26,3,14,Build test automation framework,2,QA,4,11.7,11.6,1,2024-09-06,2024-09-07,Done,Completed
+469,40,3,14,Create login form with validation,6,Frontend,4,23.0,51.6,4,2024-09-06,2024-09-14,Done,Late
+470,18,3,14,Write integration test cases,3,Testing,2,9.2,17.5,2,2024-09-04,2024-09-07,Done,Late
+471,45,3,15,Design admin panel interface,2,Frontend,3,9.7,10.2,3,2024-09-15,2024-09-18,Done,Completed
+472,23,3,13,Build local database storage,4,Mobile,2,12.2,20.1,4,2024-08-22,2024-08-26,Done,Late
+473,20,3,14,Implement clustering algorithm,5,DataScience,5,21.0,42.5,3,2024-09-04,2024-09-11,Done,Late
+474,35,3,12,Implement container registry,3,DevOps,5,18.7,19.9,1,2024-08-15,2024-08-18,Done,Completed
+475,50,3,14,Create smoke test suite,3,QA,2,12.9,11.9,3,2024-09-04,2024-09-07,Done,Completed
+476,37,3,13,Implement role-based access control,3,Backend,4,18.4,45.9,4,2024-08-26,2024-09-01,Done,Late
+477,19,3,15,Create end-to-end test scenarios,6,QA,4,13.4,16.8,3,2024-09-15,2024-09-18,Done,Late
+478,18,3,14,Implement search functionality,4,Backend,4,15.2,14.7,3,2024-09-04,2024-09-07,Done,Completed
+479,6,3,14,Design database indexing strategy,4,Backend,4,24.8,10.4,3,2024-09-04,,Testing,InProgress
+480,33,3,13,Implement API rate limiting,7,Backend,6,24.9,38.3,4,2024-08-27,2024-08-31,Done,Late
+481,22,3,13,Build CI/CD test pipeline,3,QA,4,13.1,14.0,2,2024-08-24,2024-08-25,Done,Completed
+482,43,3,13,Build search filter interface,6,Frontend,4,13.8,6.7,4,2024-08-25,,In Progress,InProgress
+483,16,3,13,Design admin panel interface,3,Frontend,3,13.2,8.5,4,2024-08-27,,In Progress,InProgress
+484,2,3,14,Create dropdown menu component,4,Frontend,2,10.6,8.5,4,2024-09-01,,Code Review,InProgress
+485,42,3,14,Design A/B testing framework,3,DataScience,4,26.3,11.9,2,2024-09-02,,Code Review,InProgress
+486,14,3,14,Implement app deep linking,1,Mobile,2,9.5,5.6,3,2024-09-03,,Code Review,InProgress
+487,48,3,13,Build audit logging system,4,Backend,6,34.6,21.9,4,2024-08-27,,Code Review,InProgress
+488,49,3,13,Perform exploratory testing,1,Testing,1,2.9,1.4,2,2024-08-22,,Code Review,InProgress
+489,42,3,15,Build recommendation engine,4,DataScience,5,31.9,14.8,2,2024-09-13,,In Progress,InProgress
+490,13,3,12,Design ETL process workflow,6,DataScience,5,24.2,17.4,5,2024-08-15,,In Progress,InProgress
+491,8,3,14,Build audit logging system,6,Backend,4,19.9,20.4,3,2024-09-01,2024-09-03,Done,Completed
+492,47,3,13,Create smoke test suite,6,QA,4,14.7,8.4,2,2024-08-27,,Code Review,InProgress
+493,40,3,15,Optimize image loading performance,5,Frontend,3,20.5,22.2,4,2024-09-14,2024-09-18,Done,Completed
+494,34,3,12,Design landing page hero section,4,Frontend,2,10.2,20.2,5,2024-08-13,2024-08-17,Done,Late
+495,2,3,13,Implement lazy loading for images,2,Frontend,3,16.0,9.5,2,2024-08-25,,Testing,InProgress
+496,12,3,13,Create background job processor,5,Backend,5,24.3,19.8,3,2024-08-23,2024-08-25,Done,Completed
+497,16,3,14,Build search filter interface,1,Frontend,2,8.2,10.9,5,2024-09-06,2024-09-08,Done,Late
+498,6,3,15,Implement data caching layer,6,Backend,5,25.7,37.7,4,2024-09-11,2024-09-16,Done,Late
+499,49,3,15,Write integration test cases,1,Testing,3,12.9,12.2,3,2024-09-14,2024-09-17,Done,Completed
+500,26,3,13,Create splash screen animation,5,Mobile,4,15.6,20.6,3,2024-08-23,2024-08-26,Done,Late
+501,18,3,14,Build test data generators,2,Testing,2,12.8,31.9,4,2024-09-03,2024-09-06,Done,Late
+502,34,3,14,Execute acceptance testing,1,Testing,1,3.4,3.7,1,2024-09-04,2024-09-05,Done,Completed
+503,19,3,13,Create release notes,4,Documentation,3,11.9,9.7,4,2024-08-22,2024-08-23,Done,Completed
+504,18,3,14,Design API versioning strategy,4,Backend,5,26.8,48.8,5,2024-09-05,2024-09-11,Done,Late
+505,40,3,15,Build data visualization charts,6,Frontend,5,21.5,21.5,5,2024-09-13,2024-09-16,Done,Completed
+506,43,3,14,Implement user authentication API,5,Backend,5,29.3,24.0,4,2024-09-03,,In Progress,InProgress
+507,5,3,15,Create database migration scripts,3,Backend,5,24.4,56.1,3,2024-09-13,2024-09-20,Done,Late
+508,36,3,13,Design database schema optimization,3,Backend,5,19.4,13.6,4,2024-08-24,,Code Review,InProgress
+509,14,3,15,Implement in-app messaging,5,Mobile,4,21.4,20.6,3,2024-09-14,2024-09-17,Done,Completed
+510,16,3,13,Create notification toast system,4,Frontend,3,21.3,19.2,3,2024-08-25,2024-08-28,Done,Completed
+511,40,3,13,Design settings page UI,3,Frontend,4,18.9,10.5,2,2024-08-22,,Testing,InProgress
+512,47,3,12,Build performance benchmarking,4,QA,4,14.9,11.5,1,2024-08-12,,In Progress,InProgress
+513,8,3,15,Design admin panel interface,4,Frontend,4,18.5,19.8,4,2024-09-14,2024-09-16,Done,Completed
+514,16,3,13,Setup SSL certificate management,3,DevOps,5,19.4,17.3,1,2024-08-22,2024-08-26,Done,Completed
+515,23,3,14,Implement app deep linking,4,Mobile,3,16.2,13.2,1,2024-09-02,2024-09-03,Done,Completed
+516,40,3,14,Implement pagination component,5,Frontend,4,23.2,39.9,4,2024-09-01,2024-09-05,Done,Late
+517,24,3,13,Create responsive table component,5,Frontend,4,21.5,25.0,4,2024-08-23,2024-08-28,Done,Late
+518,20,3,15,Implement role-based access control,7,Backend,6,31.5,30.1,3,2024-09-13,2024-09-18,Done,Completed
+519,31,3,15,Create design system library,1,UXDesign,3,11.1,8.8,3,2024-09-11,2024-09-14,Done,Completed
+520,31,3,13,Configure CI/CD pipeline,5,DevOps,6,21.9,23.0,2,2024-08-23,2024-08-27,Done,Completed
